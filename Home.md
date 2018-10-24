@@ -7,6 +7,7 @@ Goal: Create simple, maintainable stylesheets
 * One (1) empty line between closely related rulesets.
 * Put line breaks between rulesets
 * Place closing brace of declaration blocks on a new line
+
 ```
 #!scss
 .Button {
@@ -36,7 +37,9 @@ Goal: Create simple, maintainable stylesheets
 * Avoid specifying units for zero values
   * `margin: 0;` instead of `margin: 0px;`
 * Limit use of shorthand declarations to instances where you must explicitly set all the available values
+
 ```
+#!scss
 // Good
 .Component {
     border: 1px solid $color-primary;
